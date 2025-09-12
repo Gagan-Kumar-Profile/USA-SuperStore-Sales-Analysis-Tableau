@@ -1,4 +1,4 @@
-# 📊 Superstore Sales, Category & Return Analysis (Tableau Dashboard)
+# 📊 Superstore Analysis (Tableau Dashboard)
 
 ## 📌 Project Overview
 This project presents an interactive **Tableau Dashboard** created using the famous **Superstore dataset**.  
