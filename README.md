@@ -59,8 +59,8 @@ To analyze business performance across multiple dimensions (sales, profit, regio
 ---
 
 ## 🤝 Connect with Me
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/gagan-kumar-05b66326b/)  
-- **GitHub:** [Your GitHub Profile](https://github.com/Gagan-Kumar-Profile)  
+- **LinkedIn:** (https://www.linkedin.com/in/gagan-kumar-05b66326b/)  
+- **GitHub:** (https://github.com/Gagan-Kumar-Profile)  
 
 ---
 
